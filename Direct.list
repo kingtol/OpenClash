@@ -612,3 +612,8 @@ DOMAIN-SUFFIX,iepose.cn
 DOMAIN-SUFFIX,nblink.cc
 DOMAIN-SUFFIX,iepose.com
 DOMAIN-SUFFIX,ionewu.com
+
+# T3 Code / T3 Connect 远端中继与 Cloudflare Argo Tunnel 直连（防代理抖动断连）— 2026-12-11 运维
+DOMAIN-SUFFIX,t3.codes
+DOMAIN-SUFFIX,argotunnel.com
+DOMAIN-SUFFIX,cftunnel.com
